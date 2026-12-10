@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T15:26:35.084Z",
+  "updatedAt": "2026-12-10T15:26:42.893Z",
   "images": [
+    {
+      "id": "f4916531-de27-454e-8712-ce7c84cfd0ef",
+      "path": "testupload/三团03.gif",
+      "filename": "三团03.gif",
+      "size": 129758,
+      "md5": "d35865a71c4a9ec58ac85021430f10b3",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-10T15:26:40.690Z",
+      "updatedAt": "2026-12-10T15:26:40.690Z",
+      "status": "ok",
+      "fileSha": "23337030a212994685043eea653cbb89b7a2149c"
+    },
     {
       "id": "40cc984a-ba44-4b13-9cdc-3a05ddd63cf9",
       "path": "testupload/三团02.gif",
