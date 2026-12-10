@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T15:26:42.893Z",
+  "updatedAt": "2026-12-10T15:27:00.765Z",
   "images": [
+    {
+      "id": "bd9ccdd2-e8db-4f06-9db9-f16cfab27091",
+      "path": "testupload/芯创客图标.jpg",
+      "filename": "芯创客图标.jpg",
+      "size": 411913,
+      "md5": "56a653a9420cacdfce1788bbe4c402ed",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-10T15:26:58.850Z",
+      "updatedAt": "2026-12-10T15:26:58.850Z",
+      "status": "ok",
+      "fileSha": "18efc7c64d8a3168cdfe723da4c5f5df2edb8b3b"
+    },
     {
       "id": "f4916531-de27-454e-8712-ce7c84cfd0ef",
       "path": "testupload/三团03.gif",
