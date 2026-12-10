@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-10T15:23:00.648Z",
+  "images": [
+    {
+      "id": "0f53b59e-4b5f-4d7b-90e3-4ba402e9dd13",
+      "path": "testupload/003.jpg",
+      "filename": "003.jpg",
+      "size": 79106,
+      "md5": "ed4c81928b3ae7826b1f7d25dcdfc65d",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-10T15:22:59.183Z",
+      "updatedAt": "2026-12-10T15:22:59.183Z",
+      "status": "ok",
+      "fileSha": "7f1e12ccd8076b181cbfa64da529e62c1a7aea67"
+    },
+    {
+      "id": "d8a9657e-72b0-4429-8cc4-f6ddb7032742",
+      "path": "testupload/002.jpg",
+      "filename": "002.jpg",
+      "size": 128946,
+      "md5": "b6f8fc05b5fc5773e2727cd4aa8e99c0",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-10T15:22:51.692Z",
+      "updatedAt": "2026-12-10T15:22:51.692Z",
+      "status": "ok",
+      "fileSha": "b79f8d1ceccfb0f20a3d31fc49181d8d0b655f4e"
+    },
+    {
+      "id": "1da40b61-7453-4872-8698-fdcbcb52322b",
+      "path": "testupload/001.jpg",
+      "filename": "001.jpg",
+      "size": 48907,
+      "md5": "3773d1668bdfe860edef9ca1e2afff99",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-10T15:22:46.132Z",
+      "updatedAt": "2026-12-10T15:22:46.132Z",
+      "status": "ok",
+      "fileSha": "1c25966637612a0be4c43cdcfce68d703d9cb773"
+    }
+  ]
+}
