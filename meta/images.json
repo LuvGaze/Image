@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T15:25:47.553Z",
+  "updatedAt": "2026-12-10T15:25:55.653Z",
   "images": [
+    {
+      "id": "44ecf477-8a82-46b7-b4a2-0a7bbb48fd4c",
+      "path": "testupload/MC1.jpg",
+      "filename": "MC1.jpg",
+      "size": 184116,
+      "md5": "8091a99165511725166b2b92407c5293",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-10T15:25:53.961Z",
+      "updatedAt": "2026-12-10T15:25:53.961Z",
+      "status": "ok",
+      "fileSha": "807523bc5437a6d5e16c0f91f0482a2990ca8d5a"
+    },
     {
       "id": "ea350cea-836a-4394-803f-244fea6f96f9",
       "path": "testupload/favicon.ico",
