@@ -7,9 +7,9 @@
 	},
 	"maxSizeKB": 3072,
 	"imageRoute": "",
-	"siteUrl": "http://localhost:5173",
+	"siteUrl": "https://test.luvgaze.com",
 	"adminUsername": "LuvGaze",
-	"adminPasswordHash": "$2a$10$pfrdjzm0C4Cmqts7BiLo5.3DidM.CoZMpnlmgiSGxnhEfXgYoKiga",
+	"adminPasswordHash": "$2a$10$T/jyHuISB1cYoX.Z5ss.ZereTyGEPS4EVGCbMNZtaLivBkOLJbTJy",
 	"sessionDays": 7,
 	"cdns": [
 		{
