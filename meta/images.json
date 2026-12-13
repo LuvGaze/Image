@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T12:35:51.125Z",
+  "images": [
+    {
+      "id": "2a7924cf-9981-49ad-884a-33b2fc8bb518",
+      "path": "image/001.jpg",
+      "filename": "001.jpg",
+      "size": 48907,
+      "md5": "3773d1668bdfe860edef9ca1e2afff99",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-13T12:35:51.125Z",
+      "updatedAt": "2026-12-13T12:35:51.125Z",
+      "status": "ok",
+      "fileSha": "1c25966637612a0be4c43cdcfce68d703d9cb773"
+    }
+  ]
+}
