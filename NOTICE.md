@@ -15,4 +15,4 @@ confirmText: ""
 # Meow 图床公告 · 2026 年 12 月 13日
 
 - 欢迎使用 Meow 图床
-- 若你在使用过程中遇到了任何问题或好的想法，均可提交 [issues](https://github.com/LuvGaze/Meow/issues) 或发送[邮件](mailto:2773434682@qq.com)以便后续更新。
+- 若你在使用过程中遇到了任何问题或好的想法，均可提交 [issues](https://github.com/LuvGaze/Meow/issues) 或发送邮件至 <small>2773434682@qq.com</small> 以便后续更新。
