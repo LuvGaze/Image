@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T12:36:17.600Z",
+  "images": [
+    {
+      "id": "95fc3368-bd88-4163-a865-b9ad30353801",
+      "path": "image/005.jpg",
+      "filename": "005.jpg",
+      "size": 1363935,
+      "md5": "6cbc6ae6316ed4215608adf387e70fa9",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-13T12:36:15.781Z",
+      "updatedAt": "2026-12-13T12:36:15.781Z",
+      "status": "ok",
+      "fileSha": "4c0f394dab28f145a64ac52e73bd39e8182367dd"
+    },
+    {
+      "id": "4032d22e-b2f1-4085-960d-8cc7bd92e3bc",
+      "path": "image/004.jpg",
+      "filename": "004.jpg",
+      "size": 1900317,
+      "md5": "0e95aac3dd980384fec5f3117c01ca5b",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-13T12:36:08.848Z",
+      "updatedAt": "2026-12-13T12:36:08.848Z",
+      "status": "ok",
+      "fileSha": "2875efd62929c7c39a2eb4771a442b1e5caa45c5"
+    },
+    {
+      "id": "76dc4625-a589-468f-84d1-63400884b005",
+      "path": "image/003.jpg",
+      "filename": "003.jpg",
+      "size": 79106,
+      "md5": "ed4c81928b3ae7826b1f7d25dcdfc65d",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-13T12:36:02.642Z",
+      "updatedAt": "2026-12-13T12:36:02.642Z",
+      "status": "ok",
+      "fileSha": "7f1e12ccd8076b181cbfa64da529e62c1a7aea67"
+    },
+    {
+      "id": "5e48abc8-117f-4487-99dc-a8a36ad3d5dd",
+      "path": "image/002.jpg",
+      "filename": "002.jpg",
+      "size": 128946,
+      "md5": "b6f8fc05b5fc5773e2727cd4aa8e99c0",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-13T12:35:56.359Z",
+      "updatedAt": "2026-12-13T12:35:56.359Z",
+      "status": "ok",
+      "fileSha": "b79f8d1ceccfb0f20a3d31fc49181d8d0b655f4e"
+    },
+    {
+      "id": "2a7924cf-9981-49ad-884a-33b2fc8bb518",
+      "path": "image/001.jpg",
+      "filename": "001.jpg",
+      "size": 48907,
+      "md5": "3773d1668bdfe860edef9ca1e2afff99",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-13T12:35:51.125Z",
+      "updatedAt": "2026-12-13T12:35:51.125Z",
+      "status": "ok",
+      "fileSha": "1c25966637612a0be4c43cdcfce68d703d9cb773"
+    }
+  ]
+}
