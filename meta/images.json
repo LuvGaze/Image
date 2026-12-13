@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T12:37:08.541Z",
+  "updatedAt": "2026-12-13T12:37:16.519Z",
   "images": [
+    {
+      "id": "b1a385a3-88c8-4521-b82d-7f99c33d2b90",
+      "path": "image/013.jpg",
+      "filename": "013.jpg",
+      "size": 1521804,
+      "md5": "7e52faa337f69847acfb663ca2e2af48",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-13T12:37:14.774Z",
+      "updatedAt": "2026-12-13T12:37:14.774Z",
+      "status": "ok",
+      "fileSha": "bc7dd7c28d6eac2a830cbecba692b2a3cbdf16e6"
+    },
     {
       "id": "6641b37b-e79d-44b7-b730-c010ca76f383",
       "path": "image/012.jpg",
