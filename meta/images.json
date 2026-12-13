@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T12:38:17.707Z",
+  "updatedAt": "2026-12-13T12:38:25.788Z",
   "images": [
+    {
+      "id": "ada9241c-51d2-4660-9292-68a1bc6d197b",
+      "path": "image/favicon.ico",
+      "filename": "favicon.ico",
+      "size": 258354,
+      "md5": "b1a5f60ad68942b8d06e03e1348e6ca9",
+      "title": "",
+      "description": "",
+      "tags": [],
+      "createdAt": "2026-12-13T12:38:22.626Z",
+      "updatedAt": "2026-12-13T12:38:22.626Z",
+      "status": "ok",
+      "fileSha": "c7788b3ff3f0cea75ea201c07fb906e8883b1916"
+    },
     {
       "id": "73f7c2c5-ed2a-4e53-8cf5-e095c360ca6d",
       "path": "image/26.jpg",
